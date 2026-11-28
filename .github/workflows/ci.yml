@@ -61,7 +61,7 @@ env:
   # v0.38.0 moves the pin together with dev.cajeta.unit 0.3.5, republished for it.
   #
   # v0.39.0 moves the pin together with dev.cajeta.unit 0.3.6, republished for it.
-  CAJETA_VERSION: v0.39.0
+  CAJETA_VERSION: v0.55.0
 
 jobs:
   build-test:
